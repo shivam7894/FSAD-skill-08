@@ -1,0 +1,4 @@
+com\klu\repository\ProductRepository.class
+com\klu\model\Product.class
+com\klu\controller\ProductController.class
+com\klu\ProductJpaDemoApplication.class
